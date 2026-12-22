@@ -7,6 +7,6 @@
 
 ## Areas
 
-- [[doc/index/worldforge-client-root|./]] -- 1 file
+- [[doc/index/worldforge-client-root|./]] -- 3 files
 - [[doc/index/worldforge-client-docs-agents|docs/agents/]] -- 1 file
 <!-- wiki-index:end -->
