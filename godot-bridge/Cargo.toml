@@ -1,0 +1,11 @@
+[package]
+name = "godot-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "GDExtension bridge adapting client-core to Godot"
+
+# later: add `godot` dependency and `crate-type = ["cdylib"]`
+# in a subsequent FF-1 piece. That change requires network
+# access to fetch the godot-rust crate and produces a Cargo.lock
+# update that belongs to the CI piece, not this skeleton.
